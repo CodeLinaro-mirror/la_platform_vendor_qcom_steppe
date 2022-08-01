@@ -27,6 +27,7 @@ TARGET_USES_UEFI := true
 TARGET_NO_KERNEL := false
 BOARD_PRESIL_BUILD := true
 -include $(QCPATH)/common/$(MSMSTEPPE)/BoardConfigVendor.mk
+TARGET_USES_GPQESE := false
 
 # Some framework code requires this to enable BT
 BOARD_HAVE_BLUETOOTH := false

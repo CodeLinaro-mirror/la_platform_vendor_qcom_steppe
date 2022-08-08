@@ -212,6 +212,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.midi.xml:system/etc/permissions/android.software.midi.xml
 
+#servicetracker HAL
+PRODUCT_PACKAGES += \
+    vendor.qti.hardware.servicetracker@1.0-impl \
+    vendor.qti.hardware.servicetracker@1.0-service \
+
 PRODUCT_RESTRICT_VENDOR_FILES := false
 
 # USB default HAL

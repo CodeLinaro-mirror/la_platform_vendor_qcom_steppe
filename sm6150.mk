@@ -157,7 +157,7 @@ DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     device/qcom/common/vendor_framework_compatibility_matrix.xml \
     device/qcom/$(MSMSTEPPE)/vendor_framework_compatibility_matrix.xml
 
-TARGET_USES_NQ_NFC := true
+TARGET_USES_NQ_NFC := false
 ifeq ($(TARGET_USES_NQ_NFC),true)
 PRODUCT_COPY_FILES += \
     vendor/nxp/opensource/commonsys/external/libnfc-nci/halimpl/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf
@@ -211,6 +211,11 @@ PRODUCT_PACKAGES += \
 # MIDI feature
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.software.midi.xml:system/etc/permissions/android.software.midi.xml
+
+#servicetracker HAL
+PRODUCT_PACKAGES += \
+    vendor.qti.hardware.servicetracker@1.0-impl \
+    vendor.qti.hardware.servicetracker@1.0-service \
 
 PRODUCT_RESTRICT_VENDOR_FILES := false
 
